@@ -41,3 +41,11 @@ test('the audit track can record unavailable evidence without treating it as a z
  assert.ok(validate(d).accepted);
  d.values.returned_cents=0;assert.ok(!validate(d).accepted);
 });
+
+test('official Navy public affairs links can corroborate a business system milestone',()=>{
+ const d=raw();
+ d.evidence[0].url='https://www.navy.mil/Press-Office/Press-Releases/';
+ assert.equal(validate(d).accepted,true);
+ d.evidence[0].url='https://www.navy.mil.example.org/Press-Office/';
+ assert.equal(validate(d).accepted,false);
+});

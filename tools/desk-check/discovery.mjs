@@ -14,7 +14,7 @@ function official(raw){
   try{
     const u=new URL(raw);
     return u.protocol==='https:' && !u.username && !u.password && !u.port &&
-      /(?:\.gov|\.state\.[a-z]{2}\.us)$/.test(u.hostname) && u.pathname!=='/';
+      /(?:\.gov|\.mil|\.state\.[a-z]{2}\.us)$/.test(u.hostname) && u.pathname!=='/';
   }catch{return false}
 }
 function neighbors(a,b){
