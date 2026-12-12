@@ -6,6 +6,10 @@ Which defense business systems cost more, and which slipped? Compare GAO reports
 
 The selected programs and reporting windows differ by year. A cost increase or a revised plan alone does not establish waste or an overrun. The first 18 cases are a selected sample. Frequency in this set cannot estimate prevalence.
 
+## Latest investigation
+
+[How the Navy’s accounting software could be both above and below plan](investigations/d019.md) · [Comparison table](investigations/d019.csv)
+
 ## Investigate a new case
 
 [Start with the public question](PURPOSE.md). Tasks d019 and d020 accept new case selections, calculations, links and original explanations. The offline gate checks structure and arithmetic without a predetermined answer. A second agent must check the original documents before creator approval. See the assigned task for the evidence format. The first 18 slots use the pinned comparison format below.

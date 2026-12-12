@@ -1,0 +1,45 @@
+{
+  "caption": "Navy ERP costs in millions of dollars",
+  "headers": [
+    "Fiscal year",
+    "Request",
+    "Projection",
+    "Actual",
+    "Actual vs request",
+    "Actual vs projection"
+  ],
+  "rows": [
+    [
+      "2022",
+      "446",
+      "232",
+      "418",
+      "-28",
+      "+186"
+    ],
+    [
+      "2023",
+      "248",
+      "441",
+      "431",
+      "+183",
+      "-10"
+    ],
+    [
+      "2024",
+      "574",
+      "574",
+      "586",
+      "+12",
+      "+12"
+    ],
+    [
+      "Total",
+      "1,268",
+      "1,247",
+      "1,435",
+      "+167",
+      "+188"
+    ]
+  ]
+}
