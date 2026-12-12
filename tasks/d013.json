@@ -1,0 +1,51 @@
+{
+  "id": "d013",
+  "title": "Department of Defense Healthcare Management System Modernization · Two fiscal years",
+  "question": "How did the two estimates for Department of Defense Healthcare Management System Modernization compare with the next edition?",
+  "method": "Exclude Totals. Join Table 1 rows by exact name after replacing em dashes with hyphens. Use rounded millions as displayed and convert dollar answers to integer cents. For this program compare FY 2024 actual minus projection, then FY 2025 projection minus request. Preserve signs.",
+  "evidence": "evidence/programs.csv",
+  "fields": [
+    {
+      "key": "projected_cents",
+      "unit": "cents",
+      "label": "FY24 projected"
+    },
+    {
+      "key": "actual_cents",
+      "unit": "cents",
+      "label": "FY24 actual"
+    },
+    {
+      "key": "gap_cents",
+      "unit": "cents",
+      "label": "FY24 difference"
+    },
+    {
+      "key": "requested_cents",
+      "unit": "cents",
+      "label": "FY25 requested"
+    },
+    {
+      "key": "later_cents",
+      "unit": "cents",
+      "label": "FY25 projected"
+    },
+    {
+      "key": "change_cents",
+      "unit": "cents",
+      "label": "FY25 difference"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GAO-25-107649 · Table 1",
+      "url": "https://www.gao.gov/assets/gao-25-107649.pdf#page=27",
+      "locator": "PDF page 27, February 2025 data. Dollars in millions."
+    },
+    {
+      "label": "GAO-26-108596 · Table 1",
+      "url": "https://www.gao.gov/assets/gao-26-108596.pdf#page=29",
+      "locator": "PDF page 29, February 2026 data. Dollars in millions."
+    }
+  ]
+}

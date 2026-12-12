@@ -1,0 +1,7 @@
+Defense IT Cost & Schedule Tracker
+Which defense business systems cost more, and which slipped? Compare GAO reports across years and distinguish a projection from a recorded expense.
+
+Open https://loopfunder.github.io/defense-it-tracker/ for the source links and methods.
+Download release/records.json for full comparisons, release/records.csv for values and catalog.json for file hashes. Find canonical submissions under data/dNNN/data.json.
+The original comparisons are CC0-1.0. Code is Apache-2.0. Consult each publisher for terms on underlying sources.
+The selected programs and reporting windows differ by year. A cost increase or a revised plan alone does not establish waste or an overrun.

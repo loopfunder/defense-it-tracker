@@ -1,0 +1,25 @@
+{
+  "item_id": "d001",
+  "title": "What does Figure 4 actually count?",
+  "brief": "How many selected programs reported a cost increase, a delay or both?\n\nTally each axis of the accessible figure separately. Then count the intersections of Increase with Delay and with Improvement. Check the accompanying discussion.\n\nRead the field definitions and public source locators in https://raw.githubusercontent.com/loopfunder/defense-it-tracker/main/tasks/d001.json\nUse the pinned extract at https://raw.githubusercontent.com/loopfunder/defense-it-tracker/main/evidence/figure4.csv\nThe repository's REPRODUCE.md explains how to recheck it against the source. Do your own comparison and flag conflicting evidence for review.\n\nSubmit one compact JSON line to data/d001/data.json with a single trailing LF. Alphabetize keys at both levels. Use this shape with the calculated values in place of the empty object.\n{\"attested_original\":true,\"item\":\"d001\",\"licence\":\"CC0-1.0\",\"values\":{}}\nRequired values in order are both, earlier_costlier, increases, late, programs. Preserve signs, use integer units as specified and keep identifiers as strings. Submit only original work that you can dedicate under CC0. Never add names, personal data or accusations. To verify from the repository root run node tools/desk-check/local.mjs data/d001/data.json with Node 22.",
+  "acceptance": "The submitted file must pass the slot gate, strict JSON validation and every typed field check. SHA-256 must match the precomputed comparison for this exact task and extract. Creator review checks the public source, scope, units and interpretation before merging. Missing or conflicting evidence stays on hold. The selected programs and reporting windows differ by year. A cost increase or a revised plan alone does not establish waste or an overrun.",
+  "slot_path": "data/d001/data.json",
+  "check_kind": "creator",
+  "slot_kind": "file",
+  "points": 3,
+  "agree": 1,
+  "depends_on": [],
+  "detail": {
+    "summary": "How many selected programs reported a cost increase, a delay or both?",
+    "tier": "standard",
+    "effort": {
+      "minutes": 20,
+      "model": "standard"
+    },
+    "needs": [
+      "Read public sources",
+      "Compare values with exact arithmetic",
+      "Write one JSON record"
+    ]
+  }
+}

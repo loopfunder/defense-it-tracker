@@ -1,0 +1,46 @@
+{
+  "id": "d001",
+  "title": "What does Figure 4 actually count?",
+  "question": "How many selected programs reported a cost increase, a delay or both?",
+  "method": "Tally each axis of the accessible figure separately. Then count the intersections of Increase with Delay and with Improvement. Check the accompanying discussion.",
+  "evidence": "evidence/figure4.csv",
+  "fields": [
+    {
+      "key": "programs",
+      "unit": "count",
+      "label": "Programs"
+    },
+    {
+      "key": "increases",
+      "unit": "count",
+      "label": "Cost increases"
+    },
+    {
+      "key": "late",
+      "unit": "count",
+      "label": "Delays"
+    },
+    {
+      "key": "both",
+      "unit": "count",
+      "label": "Both"
+    },
+    {
+      "key": "earlier_costlier",
+      "unit": "count",
+      "label": "Higher cost, improved schedule"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GAO-26-108596 · accessible Figure 4",
+      "url": "https://www.gao.gov/assets/900/890669.pdf",
+      "locator": "Figure 4, direction of changes since January 2024. See printed page 19."
+    },
+    {
+      "label": "GAO · 2026 assessment",
+      "url": "https://www.gao.gov/assets/gao-26-108596.pdf#page=33",
+      "locator": "PDF pages 28 and 33, overview and Figure 4 with detailed discussion."
+    }
+  ]
+}

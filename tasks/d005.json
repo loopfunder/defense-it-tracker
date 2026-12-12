@@ -1,0 +1,41 @@
+{
+  "id": "d005",
+  "title": "FY 2024 · How much moved in each direction?",
+  "question": "What is the combined size of the opposing changes behind the FY 2024 net difference?",
+  "method": "Exclude Totals. Join Table 1 rows by exact name after replacing em dashes with hyphens. Use rounded millions as displayed and convert dollar answers to integer cents. Subtract each FY 2024 projection from its actual. Sum the positive and absolute negative differences separately. Add their magnitudes, then compute the signed net.",
+  "evidence": "evidence/programs.csv",
+  "fields": [
+    {
+      "key": "higher_cents",
+      "unit": "cents",
+      "label": "Increases"
+    },
+    {
+      "key": "lower_cents",
+      "unit": "cents",
+      "label": "Decreases, magnitude"
+    },
+    {
+      "key": "gross_cents",
+      "unit": "cents",
+      "label": "Absolute movements"
+    },
+    {
+      "key": "net_cents",
+      "unit": "cents",
+      "label": "Net"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GAO-25-107649 · Table 1",
+      "url": "https://www.gao.gov/assets/gao-25-107649.pdf#page=27",
+      "locator": "PDF page 27, February 2025 data. Dollars in millions."
+    },
+    {
+      "label": "GAO-26-108596 · Table 1",
+      "url": "https://www.gao.gov/assets/gao-26-108596.pdf#page=29",
+      "locator": "PDF page 29, February 2026 data. Dollars in millions."
+    }
+  ]
+}

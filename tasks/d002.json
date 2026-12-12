@@ -1,0 +1,41 @@
+{
+  "id": "d002",
+  "title": "The overview and the figure differ",
+  "question": "Does the cost increase count in the overview match the detailed discussion?",
+  "method": "Read the cost-increase count on PDF page 28 and on page 33 of the standard report. Count Increase rows in the accessible Figure 4 and compute the absolute difference from the overview.",
+  "evidence": "evidence/figure4.csv",
+  "fields": [
+    {
+      "key": "overview",
+      "unit": "count",
+      "label": "Overview"
+    },
+    {
+      "key": "detail",
+      "unit": "count",
+      "label": "Detailed text"
+    },
+    {
+      "key": "chart",
+      "unit": "count",
+      "label": "Figure 4"
+    },
+    {
+      "key": "gap",
+      "unit": "count",
+      "label": "Difference"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GAO-26-108596 · accessible Figure 4",
+      "url": "https://www.gao.gov/assets/900/890669.pdf",
+      "locator": "Figure 4, direction of changes since January 2024. See printed page 19."
+    },
+    {
+      "label": "GAO · 2026 assessment",
+      "url": "https://www.gao.gov/assets/gao-26-108596.pdf#page=33",
+      "locator": "PDF pages 28 and 33, overview and Figure 4 with detailed discussion."
+    }
+  ]
+}
