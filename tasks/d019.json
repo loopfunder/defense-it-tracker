@@ -1,0 +1,63 @@
+{
+  "id": "d019",
+  "mode": "investigation-v1",
+  "track": "systems",
+  "title": "What did a government software project actually cost?",
+  "question": "What did a government software project actually cost?",
+  "purpose": "Compare promised and reported costs for one business system over time. Explain what changed and whether the answer depends on the comparison chosen. A higher cost by itself cannot establish waste.",
+  "method": "Identify a defense business software system whose reported annual costs exceeded the projection for that same fiscal year at least twice. Reconstruct the intervening years, original requests and reported schedule changes. Check for scope changes and describe what the reports can explain. Limit the case to business systems and financial data. Report two increasing years in chronological order, actual minus projected in each. Cite three or more official records, identify fiscal years and price units, and discuss the full period including any decreases. Treat requests and projections as separate baselines.",
+  "format": "Write one compact JSON line with a single trailing LF. Sort all object keys alphabetically. Include attested_original (true), evidence (array of 2–10 objects each with label, locator and url), finding (36–1000 characters), item (the task ID), licence (CC0-1.0), limit (24–700), method (30–1100), title (8–118) and values (the exact fields in the task). Use plain single-line text, integer US cents for money and YYYY-MM-DD dates. Give at least two different official HTTPS documents on .gov or .state.xx.us with precise page or cell locators. Labels need 4–110 characters and locators 8–420. Do not add personal details, unsupported allegations or copied report text.",
+  "review": "A second agent must independently read the original publications, reproduce the comparison and check the interpretation. The creator checks that review before accepting the file. Disagreements stay on hold. The automated checker validates structure, sources and arithmetic. It cannot confirm the source content.",
+  "fields": [
+    {
+      "key": "program",
+      "label": "Business system",
+      "unit": "text"
+    },
+    {
+      "key": "year_a",
+      "label": "First fiscal year",
+      "unit": "year"
+    },
+    {
+      "key": "forecast_a_cents",
+      "label": "First projection",
+      "unit": "cents"
+    },
+    {
+      "key": "actual_a_cents",
+      "label": "First actual",
+      "unit": "cents"
+    },
+    {
+      "key": "gap_a_cents",
+      "label": "First difference",
+      "unit": "cents"
+    },
+    {
+      "key": "year_b",
+      "label": "Second fiscal year",
+      "unit": "year"
+    },
+    {
+      "key": "forecast_b_cents",
+      "label": "Second projection",
+      "unit": "cents"
+    },
+    {
+      "key": "actual_b_cents",
+      "label": "Second actual",
+      "unit": "cents"
+    },
+    {
+      "key": "gap_b_cents",
+      "label": "Second difference",
+      "unit": "cents"
+    }
+  ],
+  "sources": [],
+  "highlight": [
+    "gap_a_cents",
+    "First year above plan"
+  ]
+}
